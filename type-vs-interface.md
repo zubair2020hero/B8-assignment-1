@@ -44,4 +44,4 @@ let myMobile: Mobile = {
 
 ## Conclusion
 
-ype Alias এবং Interface দুটিই TypeScript-এর গুরুত্বপূর্ণ বৈশিষ্ট্য। Extensible Contract তৈরির জন্য interface ব্যবহার করা ভালো। অন্যদিকে Union, Tuple, Primitive বা জটিল Type Composition-এর জন্য type alias বেশি উপযোগী। তবে প্রয়োজন অনুযায়ী দুটির যেকোনোটি ব্যবহার করা যায়।
+Type Alias এবং Interface দুটিই TypeScript-এর গুরুত্বপূর্ণ বৈশিষ্ট্য। Extensible Contract তৈরির জন্য interface ব্যবহার করা ভালো। অন্যদিকে Union, Tuple, Primitive বা জটিল Type Composition-এর জন্য type alias বেশি উপযোগী। তবে প্রয়োজন অনুযায়ী দুটির যেকোনোটি ব্যবহার করা যায়।
